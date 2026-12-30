@@ -1,0 +1,38 @@
+{
+  "title": "DataZone",
+  "latinTitle": "DATAZONE",
+  "subtitle": "金仓数据库技术博客",
+  "mastheadMotto": "金仓数据库 · 开发与运维",
+  "tagline": "把金仓数据库的实践，写成可检索、可复用的答案。",
+  "description": "DataZone 是面向开发者和 DBA 的金仓数据库（KingbaseES）技术博客，关注 Oracle/MySQL 迁移、慢 SQL 优化、备份恢复与高可用切换，整理可验证的技术实践与案例。",
+  "url": "https://techai.top",
+  "language": "zh-CN",
+  "locale": "zh_CN",
+  "timezone": "Asia/Shanghai",
+  "author": {
+    "name": "sandyaiotsoft",
+    "bio": "DataZone 的维护者，整理金仓数据库（KingbaseES）开发与运维实践。",
+    "email": "",
+    "url": "https://github.com/sandyaiotsoft"
+  },
+  "nav": [
+    { "label": "文章", "href": "/" },
+    { "label": "导航", "href": "/guide/" },
+    { "label": "归档", "href": "/archive/" },
+    { "label": "标签", "href": "/tags/" },
+    { "label": "关于", "href": "/about/" }
+  ],
+  "postsPerPage": 10,
+  "geo": {
+    "allowAiCrawlers": true
+  },
+  "seo": {
+    "ogImage": "/assets/og-default.png",
+    "twitterHandle": "",
+    "verification": {
+      "google": "",
+      "bing": "",
+      "baidu": ""
+    }
+  }
+}

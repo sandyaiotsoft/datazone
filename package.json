@@ -1,0 +1,22 @@
+{
+  "name": "datazone-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DataZone: a lightweight Markdown blog for KingbaseES notes, static, SEO and GEO ready.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node src/dev.mjs",
+    "new": "node scripts/new-post.mjs",
+    "test": "node --test",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "highlight.js": "^11.13.0",
+    "markdown-it": "^15.3.0",
+    "yaml": "^2.9.1"
+  }
+}
