@@ -16,3 +16,4 @@ Thumbs.db
 .tmp-local/
 .tmp-e2e/
 .tmp-cert/
+.tmp-traffic/
